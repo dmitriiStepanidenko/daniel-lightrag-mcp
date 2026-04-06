@@ -185,4 +185,5 @@ temp_test_*.py
 debug_temp_*.py
 
 
-
+# result from nix artifacts
+result
